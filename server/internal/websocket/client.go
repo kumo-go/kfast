@@ -1,5 +1,5 @@
 // +----------------------------------------------------------------------
-// | XYGo Admin [ Vue3 + GoFrame 企业级中后台管理系统 ]
+// | Kumo Admin [ 管理系统 ]
 // +----------------------------------------------------------------------
 // | Copyright (c) 2026 大连星韵网络科技有限公司 All rights reserved.
 // +----------------------------------------------------------------------
@@ -43,7 +43,7 @@ type Client struct {
 	Conn          *websocket.Conn // 底层连接
 	Send          chan []byte     // 发送缓冲区
 	Tags          []string        // 已订阅的标签
-	tagMu         sync.RWMutex   // 标签锁
+	tagMu         sync.RWMutex    // 标签锁
 	HeartbeatTime int64           // 上次心跳时间戳
 	IP            string          // 客户端 IP
 	UserAgent     string          // User-Agent

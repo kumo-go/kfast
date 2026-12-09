@@ -1,5 +1,5 @@
 // +----------------------------------------------------------------------
-// | XYGo Admin [ Vue3 + GoFrame 企业级中后台管理系统 ]
+// | Kumo Admin [ 管理系统 ]
 // +----------------------------------------------------------------------
 // | Copyright (c) 2026 大连星韵网络科技有限公司 All rights reserved.
 // +----------------------------------------------------------------------
@@ -22,9 +22,9 @@ import (
 
 // LoginProtectConfig 登录防暴力破解配置
 type LoginProtectConfig struct {
-	Enabled    bool // 是否启用
-	MaxRetries int  // 最大连续失败次数
-	LockMinutes int // 锁定时长（分钟）
+	Enabled     bool // 是否启用
+	MaxRetries  int  // 最大连续失败次数
+	LockMinutes int  // 锁定时长（分钟）
 }
 
 // getLoginProtectConfig 从配置文件读取防暴力配置

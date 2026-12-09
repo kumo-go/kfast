@@ -1116,7 +1116,7 @@ CREATE TABLE `xy_member_notice` (
 --
 
 INSERT INTO `xy_member_notice` (`id`, `title`, `content`, `type`, `target`, `target_id`, `sender`, `status`, `created_at`) VALUES
-(1, '欢迎使用 XYGo Admin', '感谢您注册成为我们的会员！您可以在会员中心管理个人信息、查看积分和余额变动记录。每天记得签到领取积分哦！', 'system', 'all', 0, '系统', 1, 1770908749),
+(1, '欢迎使用 Kumo Admin', '感谢您注册成为我们的会员！您可以在会员中心管理个人信息、查看积分和余额变动记录。每天记得签到领取积分哦！', 'system', 'all', 0, '系统', 1, 1770908749),
 (2, '每日签到功能上线', '全新的每日签到功能现已上线！每日签到可获得随机积分奖励，连续签到天数越多，奖励越丰厚。快来试试吧！', 'feature', 'all', 0, '系统', 1, 1770908749),
 (3, 'test a notify', '<p>这是一个测试通知</p>', 'system', 'all', 0, 'Xygo', 1, 1770910671);
 
@@ -1233,8 +1233,8 @@ CREATE TABLE `xy_sys_config` (
 --
 
 INSERT INTO `xy_sys_config` (`id`, `group`, `group_name`, `name`, `key`, `value`, `type`, `options`, `rules`, `sort`, `remark`, `allow_del`, `created_by`, `updated_by`, `create_time`, `update_time`) VALUES
-(1, 'basics', '基础设置', '站点名称', 'site_name', 'XYGo Admin', 'text', NULL, '{\"max\": 50, \"required\": true}', 10, '后台标题/LOGO文字', 0, 0, 0, 0, 1770737799),
-(2, 'basics', '基础设置', '站点副标题', 'site_subtitle', '下一代 GoFrame 管理后台', 'text', NULL, '{\"max\": 100}', 11, '登录页/浏览器标题副文案', 0, 0, 0, 0, 1770737799),
+(1, 'basics', '基础设置', '站点名称', 'site_name', 'Kumo Admin', 'text', NULL, '{\"max\": 50, \"required\": true}', 10, '后台标题/LOGO文字', 0, 0, 0, 0, 1770737799),
+(2, 'basics', '基础设置', '站点副标题', 'site_subtitle', '下一代 铁馆长 管理后台', 'text', NULL, '{\"max\": 100}', 11, '登录页/浏览器标题副文案', 0, 0, 0, 0, 1770737799),
 (3, 'basics', '基础设置', 'ICP备案号', 'site_icp', '粤ICP备000000号', 'text', NULL, '{\"max\": 50}', 20, '展示在页脚的备案号', 0, 0, 0, 0, 1770737799),
 (4, 'basics', '基础设置', '站点时区', 'site_timezone', 'Asia/Shanghai', 'select', '{\"options\": [{\"label\": \"上海(Asia/Shanghai)\", \"value\": \"Asia/Shanghai\"}, {\"label\": \"UTC\", \"value\": \"UTC\"}]}', '{\"required\": true}', 30, '影响时间显示/日志默认时区', 0, 0, 0, 0, 1770737799),
 (5, 'basics', '基础设置', '是否关闭站点', 'site_closed', '0', 'switch', NULL, '{\"required\": true}', 40, '1=关闭，0=正常访问', 0, 0, 0, 0, 1770737799),

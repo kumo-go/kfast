@@ -1,5 +1,5 @@
 // +----------------------------------------------------------------------
-// | XYGo Admin [ Vue3 + GoFrame 企业级中后台管理系统 ]
+// | Kumo Admin [ 管理系统 ]
 // +----------------------------------------------------------------------
 // | Copyright (c) 2026 大连星韵网络科技有限公司 All rights reserved.
 // +----------------------------------------------------------------------
@@ -21,13 +21,13 @@ import (
 
 // clientManager Hub 管理器
 type clientManager struct {
-	clients     map[*Client]bool      // 所有连接
-	clientsLock sync.RWMutex          // 连接锁
-	users       map[string][]*Client  // 用户 -> 连接列表（多设备）
-	usersLock   sync.RWMutex          // 用户锁
-	Register    chan *Client           // 注册
-	Unregister  chan *Client           // 注销
-	stopCh      chan struct{}          // 停止信号
+	clients     map[*Client]bool     // 所有连接
+	clientsLock sync.RWMutex         // 连接锁
+	users       map[string][]*Client // 用户 -> 连接列表（多设备）
+	usersLock   sync.RWMutex         // 用户锁
+	Register    chan *Client         // 注册
+	Unregister  chan *Client         // 注销
+	stopCh      chan struct{}        // 停止信号
 }
 
 // Manager 全局 Hub 实例

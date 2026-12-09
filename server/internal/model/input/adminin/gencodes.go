@@ -1,5 +1,5 @@
 // +----------------------------------------------------------------------
-// | XYGo Admin [ Vue3 + GoFrame 企业级中后台管理系统 ]
+// | Kumo Admin [ 管理系统 ]
 // +----------------------------------------------------------------------
 // | Copyright (c) 2026 大连星韵网络科技有限公司 All rights reserved.
 // +----------------------------------------------------------------------
@@ -182,11 +182,11 @@ type GenCodesSyncFieldsInp struct {
 
 // FieldDiff 单个字段的差异
 type FieldDiff struct {
-	Name      string `json:"name"      dc:"字段名"`
-	Action    string `json:"action"    dc:"操作: add/drop/modify"`
-	Detail    string `json:"detail"    dc:"变更详情"`
-	SQL       string `json:"sql"       dc:"DDL SQL"`
-	IsRisky   bool   `json:"isRisky"   dc:"是否有风险（如删除、缩小类型）"`
+	Name    string `json:"name"      dc:"字段名"`
+	Action  string `json:"action"    dc:"操作: add/drop/modify"`
+	Detail  string `json:"detail"    dc:"变更详情"`
+	SQL     string `json:"sql"       dc:"DDL SQL"`
+	IsRisky bool   `json:"isRisky"   dc:"是否有风险（如删除、缩小类型）"`
 }
 
 type GenCodesSyncFieldsModel struct {
@@ -202,9 +202,9 @@ type GenCodesExecuteDDLInp struct {
 // ==================== 创建数据表 ====================
 
 type GenCodesCreateTableInp struct {
-	TableName    string               `json:"tableName"    v:"required#表名不能为空"  dc:"表名"`
-	TableComment string               `json:"tableComment" v:"required#表注释不能为空" dc:"表注释"`
-	Columns      []CreateTableColumn  `json:"columns"      v:"required#字段不能为空"  dc:"字段列表"`
+	TableName    string              `json:"tableName"    v:"required#表名不能为空"  dc:"表名"`
+	TableComment string              `json:"tableComment" v:"required#表注释不能为空" dc:"表注释"`
+	Columns      []CreateTableColumn `json:"columns"      v:"required#字段不能为空"  dc:"字段列表"`
 }
 
 type CreateTableColumn struct {

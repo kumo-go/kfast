@@ -1,5 +1,5 @@
 // +----------------------------------------------------------------------
-// | XYGo Admin [ Vue3 + GoFrame 企业级中后台管理系统 ]
+// | Kumo Admin [ 管理系统 ]
 // +----------------------------------------------------------------------
 // | Copyright (c) 2026 大连星韵网络科技有限公司 All rights reserved.
 // +----------------------------------------------------------------------
@@ -17,9 +17,9 @@ import (
 )
 
 // InitPerformanceMonitor 初始化性能监控配置
-// - 慢查询：GoFrame 的 database.debug=true 已自动输出每条 SQL 耗时
-//   本函数仅读取配置并打印启用状态，实际监控由 SlowApiMonitor 中间件完成
-// - 慢接口：通过 middleware.SlowApiMonitor 在请求维度监控耗时
+//   - 慢查询：GoFrame 的 database.debug=true 已自动输出每条 SQL 耗时
+//     本函数仅读取配置并打印启用状态，实际监控由 SlowApiMonitor 中间件完成
+//   - 慢接口：通过 middleware.SlowApiMonitor 在请求维度监控耗时
 func InitPerformanceMonitor(ctx context.Context) {
 	// 慢查询监控状态
 	slowQueryEnabled := g.Cfg().MustGet(ctx, "performance.slowQuery.enabled").Bool()

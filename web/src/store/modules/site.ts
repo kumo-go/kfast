@@ -1,5 +1,5 @@
 // +----------------------------------------------------------------------
-// | XYGo Admin [ Vue3 + GoFrame 企业级中后台管理系统 ]
+// | Kumo Admin [ 管理系统 ]
 // +----------------------------------------------------------------------
 // | Copyright (c) 2026 大连星韵网络科技有限公司 All rights reserved.
 // +----------------------------------------------------------------------
@@ -27,8 +27,8 @@ export const useSiteStore = defineStore(
   () => {
     // 站点信息
     const siteInfo = ref<Partial<SiteInfo>>({
-      siteName: 'XYGo Admin',
-      siteSubtitle: '基于GoFrame和Vue3的后台管理系统',
+      siteName: 'Kumo Admin',
+      siteSubtitle: '管理系统',
       logo: '',
       themeColor: '#1890ff',
       description: '',
@@ -72,7 +72,7 @@ export const useSiteStore = defineStore(
      * 获取站点名称
      */
     const getSiteName = (): string => {
-      return siteInfo.value.siteName || 'XYGo Admin'
+      return siteInfo.value.siteName || 'Kumo Admin'
     }
 
     /**

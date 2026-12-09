@@ -1,5 +1,5 @@
 // +----------------------------------------------------------------------
-// | XYGo Admin [ Vue3 + GoFrame 企业级中后台管理系统 ]
+// | Kumo Admin [ 管理系统 ]
 // +----------------------------------------------------------------------
 // | Copyright (c) 2026 大连星韵网络科技有限公司 All rights reserved.
 // +----------------------------------------------------------------------
@@ -30,8 +30,8 @@ type RouteInfo struct {
 // menuRouteCache 菜单路由缓存（权限点 -> 路由信息）
 var menuRouteCache struct {
 	sync.RWMutex
-	data    map[string]*RouteInfo // key: "METHOD /path"
-	loaded  bool
+	data   map[string]*RouteInfo // key: "METHOD /path"
+	loaded bool
 }
 
 // GetRouteInfoByPerm 根据权限点获取路由信息
@@ -121,8 +121,9 @@ func loadMenuRouteCache(ctx context.Context) {
 
 // findModuleName 向上查找所属模块名称
 // 逻辑：如果当前是按钮(type=3)，取其父菜单(type=2)的 title；
-//       如果当前是菜单(type=2)，取其父目录(type=1)的 title；
-//       如果找不到父级，用自身 title
+//
+//	如果当前是菜单(type=2)，取其父目录(type=1)的 title；
+//	如果找不到父级，用自身 title
 func findModuleName(menu *entity.AdminMenu, menuMap map[uint64]*entity.AdminMenu) string {
 	current := menu
 

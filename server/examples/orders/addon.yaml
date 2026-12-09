@@ -3,7 +3,7 @@ version: "1.0.0"
 min_version: "1.5.3"
 title: "订单 AI 示例"
 description: "用可重复的门店订单核对 AI 统计。"
-author: "XYGo"
+author: "Kumo"
 menus:
   admin:
     - title: "订单示例"

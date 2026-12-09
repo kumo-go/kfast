@@ -1,5 +1,5 @@
 // +----------------------------------------------------------------------
-// | XYGo Admin 在线更新逻辑
+// | Kumo Admin 在线更新逻辑
 // +----------------------------------------------------------------------
 // | 用途：从远程检查更新、下载更新包、对比冲突、应用文件变更、执行数据库迁移
 // +----------------------------------------------------------------------
@@ -60,7 +60,7 @@ type VersionInfo struct {
 }
 
 type UpdateIndex struct {
-	Latest   string                      `json:"latest"`
+	Latest   string                       `json:"latest"`
 	Editions map[string]EditionUpdateList `json:"editions"`
 }
 
@@ -106,7 +106,7 @@ func RunUpdate(ctx context.Context) (applied bool, err error) {
 
 	fmt.Println()
 	fmt.Println("  ════════════════════════════════════════")
-	fmt.Println("  XYGo Admin 在线更新")
+	fmt.Println("  Kumo Admin 在线更新")
 	fmt.Println("  ════════════════════════════════════════")
 	fmt.Println()
 	fmt.Printf("  当前版本: v%s (%s)\n", localVersion.Version, localVersion.Edition)

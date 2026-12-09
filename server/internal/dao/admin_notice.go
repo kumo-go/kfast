@@ -1,5 +1,5 @@
 // +----------------------------------------------------------------------
-// | XYGo Admin [ Vue3 + GoFrame 企业级中后台管理系统 ]
+// | Kumo Admin [ 管理系统 ]
 // +----------------------------------------------------------------------
 // | Copyright (c) 2026 大连星韵网络科技有限公司 All rights reserved.
 // +----------------------------------------------------------------------
@@ -35,7 +35,7 @@ func (d *adminNoticeDao) Ctx(ctx context.Context) *gdb.Model {
 func (d *adminNoticeDao) Columns() *adminNoticeColumns { return &adminNoticeCols }
 
 type adminNoticeColumns struct {
-	Id, Title, Type, Content, Tag, SenderId, ReceiverId string
+	Id, Title, Type, Content, Tag, SenderId, ReceiverId   string
 	Status, Sort, Remark, ReadCount, CreatedAt, UpdatedAt string
 }
 

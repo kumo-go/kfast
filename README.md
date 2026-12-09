@@ -2,7 +2,7 @@
   <img src="https://xygoupload.xingyunwangluo.com/gitee/%E5%8D%95%E7%8B%AClogo.png" width="200" />
 </p>
 <br />
-<h1 align="center">XYGo Admin</h1>
+<h1 align="center">Kumo Admin</h1>
 <p align="center">An open-source full-stack admin framework built with Vue3 + GoFrame. Includes RBAC permissions, code generation, system monitoring and more — ready to use out of the box.</p>
 <div align="center">English | <a href="./README.zh-CN.md">简体中文</a></div>
 
@@ -35,7 +35,7 @@
 
 ### Overview
 
-XYGo Admin is a full-stack open-source admin framework. The frontend is based on [Art Design Pro](https://github.com/Daymychen/art-design-pro) (Vue3 + TypeScript + Element Plus), and the backend is powered by [GoFrame v2](https://goframe.org/). Free for commercial use without any authorization required.
+Kumo Admin is a full-stack open-source admin framework. The frontend is based on [Art Design Pro](https://github.com/Daymychen/art-design-pro) (Vue3 + TypeScript + Element Plus), and the backend is powered by [GoFrame v2](https://goframe.org/). Free for commercial use without any authorization required.
 
 ### Key Features
 
@@ -251,7 +251,7 @@ If you find this project helpful, please give us a Star on [GitHub](https://gith
 
 ### Sponsor
 
-If XYGo Admin has been helpful to you, feel free to buy the author a coffee ☕. Your support keeps the project going!
+If Kumo Admin has been helpful to you, feel free to buy the author a coffee ☕. Your support keeps the project going!
 
 <table>
   <tr>

@@ -4,7 +4,7 @@
 
     <view class="logo-area">
       <image class="logo" src="/static/logo.png" mode="aspectFit"></image>
-      <text class="app-name">XYGo Admin</text>
+      <text class="app-name">Kumo Admin</text>
       <text class="app-desc">企业级中后台管理系统</text>
     </view>
 

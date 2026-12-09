@@ -1,5 +1,5 @@
 // +----------------------------------------------------------------------
-// | XYGo Admin [ Vue3 + GoFrame 企业级中后台管理系统 ]
+// | Kumo Admin [ 管理系统 ]
 // +----------------------------------------------------------------------
 // | Copyright (c) 2026 大连星韵网络科技有限公司 All rights reserved.
 // +----------------------------------------------------------------------
@@ -39,9 +39,9 @@ type MonitorStatsReq struct {
 
 // MonitorStatsRes 性能统计响应
 type MonitorStatsRes struct {
-	Summary   *StatsSummary  `json:"summary"`   // 概览统计
-	Trend     []TrendItem    `json:"trend"`      // 请求趋势
-	ModuleTop []ModuleStats  `json:"moduleTop"`  // 模块耗时排行
+	Summary   *StatsSummary   `json:"summary"`   // 概览统计
+	Trend     []TrendItem     `json:"trend"`     // 请求趋势
+	ModuleTop []ModuleStats   `json:"moduleTop"` // 模块耗时排行
 	ErrorDist []ErrorDistItem `json:"errorDist"` // 错误分布
 }
 

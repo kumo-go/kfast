@@ -2,7 +2,7 @@
   <img src="https://xygoupload.xingyunwangluo.com/gitee/%E5%8D%95%E7%8B%AClogo.png" width="200" />
 </p>
 <br />
-<h1 align="center">XYGo Admin</h1>
+<h1 align="center">Kumo Admin</h1>
 <p align="center">基于 Vue3 + GoFrame 构建的通用开源中后台管理框架，内置权限管理、代码生成、系统监控等核心模块，开箱即用，快速启动你的业务开发。</p>
 <div align="center">简体中文 | <a href="./README.md">English</a></div>
 
@@ -35,7 +35,7 @@
 
 ### 介绍
 
-XYGo Admin 是一款全栈开源中后台管理框架，前端基于 [Art Design Pro](https://github.com/Daymychen/art-design-pro)（Vue3 + TypeScript + Element Plus），后端基于 [GoFrame v2](https://goframe.org/)。无需授权即可免费商用，希望能帮助开发者快速搭建企业级管理系统。
+Kumo Admin 是一款全栈开源中后台管理框架，前端基于 [Art Design Pro](https://github.com/Daymychen/art-design-pro)（Vue3 + TypeScript + Element Plus），后端基于 [GoFrame v2](https://goframe.org/)。无需授权即可免费商用，希望能帮助开发者快速搭建企业级管理系统。
 
 ### 主要特性
 
@@ -251,7 +251,7 @@ xygoadmin/
 
 ### 赞助支持
 
-如果 XYGo Admin 对你有帮助，欢迎请作者喝杯咖啡 ☕，你的支持是项目持续迭代的最大动力！
+如果 Kumo Admin 对你有帮助，欢迎请作者喝杯咖啡 ☕，你的支持是项目持续迭代的最大动力！
 
 <table>
   <tr>

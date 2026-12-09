@@ -1,5 +1,5 @@
 // +----------------------------------------------------------------------
-// | XYGo Admin [ Vue3 + GoFrame 企业级中后台管理系统 ]
+// | Kumo Admin [ 管理系统 ]
 // +----------------------------------------------------------------------
 // | Copyright (c) 2026 大连星韵网络科技有限公司 All rights reserved.
 // +----------------------------------------------------------------------
@@ -65,7 +65,7 @@ func resReadFile(path string) ([]byte, error) {
 type ClickConfig struct {
 	Mode          []string // text / icon
 	Length        int      // 需要点击的数量
-	ConfuseLength int     // 干扰元素数量
+	ConfuseLength int      // 干扰元素数量
 	Alpha         float64  // 透明度 0~100
 	Expire        int64    // 过期时间（秒）
 }

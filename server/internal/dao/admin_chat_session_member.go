@@ -1,5 +1,5 @@
 // +----------------------------------------------------------------------
-// | XYGo Admin [ Vue3 + GoFrame 企业级中后台管理系统 ]
+// | Kumo Admin [ 管理系统 ]
 // +----------------------------------------------------------------------
 // | Copyright (c) 2026 大连星韵网络科技有限公司 All rights reserved.
 // +----------------------------------------------------------------------
@@ -37,9 +37,9 @@ func (d *adminChatSessionMemberDao) Columns() *adminChatSessionMemberColumns {
 }
 
 type adminChatSessionMemberColumns struct {
-	Id, SessionId, UserId, Role                 string
-	UnreadCount, LastReadMsgId, IsMuted         string
-	IsDeleted, JoinedAt                         string
+	Id, SessionId, UserId, Role         string
+	UnreadCount, LastReadMsgId, IsMuted string
+	IsDeleted, JoinedAt                 string
 }
 
 var adminChatSessionMemberCols = adminChatSessionMemberColumns{

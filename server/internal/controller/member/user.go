@@ -1,5 +1,5 @@
 // +----------------------------------------------------------------------
-// | XYGo Admin [ Vue3 + GoFrame 企业级中后台管理系统 ]
+// | Kumo Admin [ 管理系统 ]
 // +----------------------------------------------------------------------
 // | Copyright (c) 2026 大连星韵网络科技有限公司 All rights reserved.
 // +----------------------------------------------------------------------
@@ -286,15 +286,15 @@ func (c *ControllerV1) GetInfo(ctx context.Context, req *member.GetInfoReq) (res
 	}
 
 	return &member.GetInfoRes{
-		Id:       output.Id,
-		Username: output.Username,
-		Nickname: output.Nickname,
-		Avatar:   output.Avatar,
-		Mobile:   output.Mobile,
-		Email:    output.Email,
-		Gender:   output.Gender,
-		Level:    output.Level,
-		GroupId:  output.GroupId,
+		Id:          output.Id,
+		Username:    output.Username,
+		Nickname:    output.Nickname,
+		Avatar:      output.Avatar,
+		Mobile:      output.Mobile,
+		Email:       output.Email,
+		Gender:      output.Gender,
+		Level:       output.Level,
+		GroupId:     output.GroupId,
 		Score:       output.Score,
 		Money:       output.Money,
 		LastLoginAt: output.LastLoginAt,

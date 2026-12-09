@@ -1,5 +1,5 @@
 // +----------------------------------------------------------------------
-// | XYGo Admin [ Vue3 + GoFrame 企业级中后台管理系统 ]
+// | Kumo Admin [ 管理系统 ]
 // +----------------------------------------------------------------------
 // | Copyright (c) 2026 大连星韵网络科技有限公司 All rights reserved.
 // +----------------------------------------------------------------------
@@ -33,10 +33,10 @@ type CrudTemplate struct {
 
 // GenConfig 代码生成器配置
 type GenConfig struct {
-	AllowedIPs    []string       `json:"allowedIPs"`
-	SelectDbs     []string       `json:"selectDbs"`
-	DisableTables []string       `json:"disableTables"`
-	Application   AppConfig      `json:"application"`
+	AllowedIPs    []string  `json:"allowedIPs"`
+	SelectDbs     []string  `json:"selectDbs"`
+	DisableTables []string  `json:"disableTables"`
+	Application   AppConfig `json:"application"`
 }
 
 // AppConfig 应用配置

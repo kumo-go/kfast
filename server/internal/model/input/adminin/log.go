@@ -1,5 +1,5 @@
 // +----------------------------------------------------------------------
-// | XYGo Admin [ Vue3 + GoFrame 企业级中后台管理系统 ]
+// | Kumo Admin [ 管理系统 ]
 // +----------------------------------------------------------------------
 // | Copyright (c) 2026 大连星韵网络科技有限公司 All rights reserved.
 // +----------------------------------------------------------------------
@@ -17,9 +17,9 @@ import "xygo/internal/model/input/form"
 // LoginLogListInp 登录日志列表入参
 type LoginLogListInp struct {
 	form.PageReq
-	Username string `json:"username" dc:"登录账号（模糊搜索）"`
-	Ip       string `json:"ip" dc:"登录IP"`
-	Status   int    `json:"status" d:"-1" dc:"状态：-1=全部 0=失败 1=成功"`
+	Username  string   `json:"username" dc:"登录账号（模糊搜索）"`
+	Ip        string   `json:"ip" dc:"登录IP"`
+	Status    int      `json:"status" d:"-1" dc:"状态：-1=全部 0=失败 1=成功"`
 	DateRange []string `json:"dateRange" dc:"时间范围"`
 }
 

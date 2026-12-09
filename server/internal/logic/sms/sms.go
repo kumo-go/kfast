@@ -206,7 +206,7 @@ func guessTestValue(name string, idx int) string {
 	case strings.Contains(n, "amount") || strings.Contains(n, "money") || strings.Contains(n, "price"):
 		return "100"
 	case strings.Contains(n, "name") || strings.Contains(n, "site"):
-		return "XYGo"
+		return "Kumo"
 	case strings.Contains(n, "phone") || strings.Contains(n, "mobile"):
 		return "13800138000"
 	default:

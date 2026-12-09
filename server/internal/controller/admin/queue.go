@@ -1,5 +1,5 @@
 // +----------------------------------------------------------------------
-// | XYGo Admin [ Vue3 + GoFrame 企业级中后台管理系统 ]
+// | Kumo Admin [ 管理系统 ]
 // +----------------------------------------------------------------------
 // | Copyright (c) 2026 大连星韵网络科技有限公司 All rights reserved.
 // +----------------------------------------------------------------------
@@ -14,8 +14,8 @@ import (
 	"context"
 
 	api "xygo/api/admin"
-	queuelogic "xygo/internal/logic/queue"
 	"xygo/internal/library/queue"
+	queuelogic "xygo/internal/logic/queue"
 )
 
 // QueueStats 队列统计

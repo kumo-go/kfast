@@ -1,4 +1,4 @@
-# XYGo Admin - Server
+# Kumo Admin - Server
 
 基于 GoFrame v2 的后端服务，提供 RESTful API。
 

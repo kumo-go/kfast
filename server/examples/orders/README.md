@@ -4,7 +4,7 @@
 
 ## 安装
 
-以下命令从仓库根目录执行，适用于安装了 Go、pnpm 和 Windows 自带 tar 的开发环境。先使用已完成数据库初始化的 XYGo Admin 1.5.3。
+以下命令从仓库根目录执行，适用于安装了 Go、pnpm 和 Windows 自带 tar 的开发环境。先使用已完成数据库初始化的 Kumo Admin 1.5.3。
 
 ```powershell
 cd server

@@ -2,7 +2,7 @@
   <view class="home-page">
     <view class="banner">
       <view class="banner-content">
-        <text class="banner-title">XYGo Admin</text>
+        <text class="banner-title">Kumo Admin</text>
         <text class="banner-desc">Vue3 + GoFrame 企业级中后台管理系统</text>
       </view>
     </view>

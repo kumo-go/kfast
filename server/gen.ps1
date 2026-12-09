@@ -1,4 +1,4 @@
-# XYGo Backend Code Generator
+# Kumo Backend Code Generator
 # Usage: .\gen.ps1 [dao|service|logic|all|build|run|clean|help]
 
 param([string]$Command = "help")
@@ -77,7 +77,7 @@ function CleanBackup {
 }
 
 function ShowHelp {
-    Write-Host "XYGo Backend Development Commands:" -ForegroundColor Cyan
+    Write-Host "Kumo Backend Development Commands:" -ForegroundColor Cyan
     Write-Host ""
     Write-Host "  .\gen.ps1 dao       Generate DAO layer (gf gen dao)"
     Write-Host "  .\gen.ps1 service   Generate Service layer (gf gen service)"

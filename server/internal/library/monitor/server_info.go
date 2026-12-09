@@ -1,5 +1,5 @@
 // +----------------------------------------------------------------------
-// | XYGo Admin [ Vue3 + GoFrame 企业级中后台管理系统 ]
+// | Kumo Admin [ 管理系统 ]
 // +----------------------------------------------------------------------
 // | Copyright (c) 2026 大连星韵网络科技有限公司 All rights reserved.
 // +----------------------------------------------------------------------
@@ -62,19 +62,19 @@ type OsInfo struct {
 
 // CpuInfo CPU 信息
 type CpuInfo struct {
-	Cores   int     `json:"cores"`   // 核心数
-	Usage   float64 `json:"usage"`   // 使用率 (%)
-	ModelName string `json:"modelName"` // CPU 型号
+	Cores     int     `json:"cores"`     // 核心数
+	Usage     float64 `json:"usage"`     // 使用率 (%)
+	ModelName string  `json:"modelName"` // CPU 型号
 }
 
 // MemoryInfo 内存信息
 type MemoryInfo struct {
-	Total       uint64  `json:"total"`       // 总量 (bytes)
-	Used        uint64  `json:"used"`        // 已用 (bytes)
-	Available   uint64  `json:"available"`   // 可用 (bytes)
-	UsageRate   float64 `json:"usageRate"`   // 使用率 (%)
-	TotalStr    string  `json:"totalStr"`    // 总量（人类可读）
-	UsedStr     string  `json:"usedStr"`     // 已用（人类可读）
+	Total     uint64  `json:"total"`     // 总量 (bytes)
+	Used      uint64  `json:"used"`      // 已用 (bytes)
+	Available uint64  `json:"available"` // 可用 (bytes)
+	UsageRate float64 `json:"usageRate"` // 使用率 (%)
+	TotalStr  string  `json:"totalStr"`  // 总量（人类可读）
+	UsedStr   string  `json:"usedStr"`   // 已用（人类可读）
 }
 
 // DiskInfo 磁盘信息

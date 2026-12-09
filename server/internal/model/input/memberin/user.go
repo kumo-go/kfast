@@ -1,5 +1,5 @@
 // +----------------------------------------------------------------------
-// | XYGo Admin [ Vue3 + GoFrame 企业级中后台管理系统 ]
+// | Kumo Admin [ 管理系统 ]
 // +----------------------------------------------------------------------
 // | Copyright (c) 2026 大连星韵网络科技有限公司 All rights reserved.
 // +----------------------------------------------------------------------
@@ -56,20 +56,20 @@ type ChangePasswordOutput struct{}
 
 // FrontendMenuItem 前台菜单项（给前端用的精简结构）
 type FrontendMenuItem struct {
-	Id           uint64             `json:"id"`
-	Pid          uint64             `json:"pid"`
-	Title        string             `json:"title"`
-	Name         string             `json:"name"`
-	Path         string             `json:"path"`
-	Component    string             `json:"component"`
-	Icon         string             `json:"icon"`
-	MenuType     string             `json:"menuType"`
-	Url          string             `json:"url"`
+	Id              uint64             `json:"id"`
+	Pid             uint64             `json:"pid"`
+	Title           string             `json:"title"`
+	Name            string             `json:"name"`
+	Path            string             `json:"path"`
+	Component       string             `json:"component"`
+	Icon            string             `json:"icon"`
+	MenuType        string             `json:"menuType"`
+	Url             string             `json:"url"`
 	Type            string             `json:"type"`
 	NavShowChildren int                `json:"navShowChildren"`
 	NoLoginValid    int                `json:"noLoginValid"`
 	Sort            int                `json:"sort"`
-	Children     []FrontendMenuItem `json:"children,omitempty"`
+	Children        []FrontendMenuItem `json:"children,omitempty"`
 }
 
 // ==================== 签到相关 ====================

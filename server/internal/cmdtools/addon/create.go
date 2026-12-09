@@ -33,7 +33,7 @@ type scaffoldData struct {
 func Create(ctx context.Context, name string) error {
 	fmt.Println()
 	fmt.Println("  ╔══════════════════════════════════════╗")
-	fmt.Println("  ║  XYGo Admin 扩展脚手架               ║")
+	fmt.Println("  ║  Kumo Admin 扩展脚手架               ║")
 	fmt.Println("  ╚══════════════════════════════════════╝")
 	fmt.Println()
 
@@ -68,7 +68,7 @@ func Create(ctx context.Context, name string) error {
 	author := gcmd.Scan("  作者: ")
 	author = strings.TrimSpace(author)
 	if author == "" {
-		author = "XYGo Developer"
+		author = "Kumo Developer"
 	}
 
 	desc := gcmd.Scan("  描述: ")

@@ -1,5 +1,5 @@
 // +----------------------------------------------------------------------
-// | XYGo Admin [ Vue3 + GoFrame 企业级中后台管理系统 ]
+// | Kumo Admin [ 管理系统 ]
 // +----------------------------------------------------------------------
 // | Copyright (c) 2026 大连星韵网络科技有限公司 All rights reserved.
 // +----------------------------------------------------------------------
@@ -83,20 +83,20 @@ type GetMenusRes struct {
 
 // MemberMenuItem 前台菜单项
 type MemberMenuItem struct {
-	Id           uint64           `json:"id"`
-	Pid          uint64           `json:"pid"`
-	Title        string           `json:"title"`
-	Name         string           `json:"name"`
-	Path         string           `json:"path"`
-	Component    string           `json:"component"`
-	Icon         string           `json:"icon"`
-	MenuType     string           `json:"menuType"`
-	Url          string           `json:"url"`
+	Id              uint64           `json:"id"`
+	Pid             uint64           `json:"pid"`
+	Title           string           `json:"title"`
+	Name            string           `json:"name"`
+	Path            string           `json:"path"`
+	Component       string           `json:"component"`
+	Icon            string           `json:"icon"`
+	MenuType        string           `json:"menuType"`
+	Url             string           `json:"url"`
 	Type            string           `json:"type"`
 	NavShowChildren int              `json:"navShowChildren"`
 	NoLoginValid    int              `json:"noLoginValid"`
 	Sort            int              `json:"sort"`
-	Children     []MemberMenuItem `json:"children,omitempty"`
+	Children        []MemberMenuItem `json:"children,omitempty"`
 }
 
 // ==================== 文件上传 ====================
@@ -165,11 +165,11 @@ type ScoreLogListRes struct {
 
 // ScoreLogItem 积分记录项
 type ScoreLogItem struct {
-	Id        uint64      `json:"id"`
-	Score     int         `json:"score"`     // 变动积分
-	Before    int         `json:"before"`    // 变动前
-	After     int         `json:"after"`     // 变动后
-	Memo      string      `json:"memo"`      // 变动原因
+	Id        uint64 `json:"id"`
+	Score     int    `json:"score"`     // 变动积分
+	Before    int    `json:"before"`    // 变动前
+	After     int    `json:"after"`     // 变动后
+	Memo      string `json:"memo"`      // 变动原因
 	CreatedAt uint64 `json:"createdAt"` // 变动时间
 }
 
@@ -192,11 +192,11 @@ type MoneyLogListRes struct {
 
 // MoneyLogItem 余额记录项
 type MoneyLogItem struct {
-	Id        uint64      `json:"id"`
-	Money     int         `json:"money"`     // 变动金额（分）
-	Before    int         `json:"before"`    // 变动前（分）
-	After     int         `json:"after"`     // 变动后（分）
-	Memo      string      `json:"memo"`      // 变动原因
+	Id        uint64 `json:"id"`
+	Money     int    `json:"money"`     // 变动金额（分）
+	Before    int    `json:"before"`    // 变动前（分）
+	After     int    `json:"after"`     // 变动后（分）
+	Memo      string `json:"memo"`      // 变动原因
 	CreatedAt uint64 `json:"createdAt"` // 变动时间
 }
 
@@ -220,12 +220,12 @@ type NoticeListRes struct {
 
 // NoticeItem 通知项
 type NoticeItem struct {
-	Id        uint64      `json:"id"`
-	Title     string      `json:"title"`
-	Content   string      `json:"content"`
-	Type      string      `json:"type"`      // system/announce/feature/maintain
-	Sender    string      `json:"sender"`
-	IsRead    bool        `json:"isRead"`    // 是否已读
+	Id        uint64 `json:"id"`
+	Title     string `json:"title"`
+	Content   string `json:"content"`
+	Type      string `json:"type"` // system/announce/feature/maintain
+	Sender    string `json:"sender"`
+	IsRead    bool   `json:"isRead"` // 是否已读
 	CreatedAt uint64 `json:"createdAt"`
 }
 

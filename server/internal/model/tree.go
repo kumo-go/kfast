@@ -1,5 +1,5 @@
 // +----------------------------------------------------------------------
-// | XYGo Admin [ Vue3 + GoFrame 企业级中后台管理系统 ]
+// | Kumo Admin [ 管理系统 ]
 // +----------------------------------------------------------------------
 // | Copyright (c) 2026 大连星韵网络科技有限公司 All rights reserved.
 // +----------------------------------------------------------------------
@@ -25,12 +25,13 @@ package model
 // - setChildren ：为节点设置 children 切片的函数。
 //
 // 使用示例（以 RoleTree 为例）：
-//   roots := model.BuildTree(
-//       roles,
-//       func(n *RoleTree) uint { return n.Id },
-//       func(n *RoleTree) uint { return n.Pid },
-//       func(n *RoleTree, children []*RoleTree) { n.Children = children },
-//   )
+//
+//	roots := model.BuildTree(
+//	    roles,
+//	    func(n *RoleTree) uint { return n.Id },
+//	    func(n *RoleTree) uint { return n.Pid },
+//	    func(n *RoleTree, children []*RoleTree) { n.Children = children },
+//	)
 func BuildTree[T any](
 	list []*T,
 	getId func(*T) uint,

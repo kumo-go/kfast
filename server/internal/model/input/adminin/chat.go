@@ -1,5 +1,5 @@
 // +----------------------------------------------------------------------
-// | XYGo Admin [ Vue3 + GoFrame 企业级中后台管理系统 ]
+// | Kumo Admin [ 管理系统 ]
 // +----------------------------------------------------------------------
 // | Copyright (c) 2026 大连星韵网络科技有限公司 All rights reserved.
 // +----------------------------------------------------------------------
@@ -24,7 +24,7 @@ type ChatSessionItem struct {
 	Name            string `json:"name"`            // 会话名称（单聊=对方昵称，群聊=群名）
 	Avatar          string `json:"avatar"`          // 头像（单聊=对方头像，群聊=群头像）
 	LastMessage     string `json:"lastMessage"`     // 最后一条消息
-	LastMessageTime int `json:"lastMessageTime"` // 最后消息时间
+	LastMessageTime int    `json:"lastMessageTime"` // 最后消息时间
 	UnreadCount     int    `json:"unreadCount"`     // 未读数
 	MemberCount     int    `json:"memberCount"`     // 成员数
 	IsMuted         int    `json:"isMuted"`         // 免打扰

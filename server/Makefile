@@ -1,8 +1,8 @@
-# XYGo 后端开发自动化脚本
+# Kumo 后端开发自动化脚本
 
 .PHONY: help
 help:
-	@echo "XYGo 后端开发命令："
+	@echo "Kumo 后端开发命令："
 	@echo ""
 	@echo "  make dao             生成 DAO 层代码（gf gen dao）"
 	@echo "  make service         生成 Service 层代码（gf gen service）"
